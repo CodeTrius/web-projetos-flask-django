@@ -1,4 +1,4 @@
-# DjangoProject
+# web-portfolio-django
 
 Portfólio em Django que lista os projetos cadastrados no banco de dados.
 
