@@ -1,7 +1,11 @@
-# ProjectWebsite
+# Projetos web em Flask e Django
 
-Projetos web em Python com Flask e Django.
+| Exemplo | O que abrir |
+| --- | --- |
+| [Portfólio em Flask](FlaskProject/) | Página definida em app.py. Dentro de FlaskProject, instale requirements.txt e execute python -m flask --app app run. |
+| [Navegação em Django](portfoliodjango/) | Aplicação com páginas de início, portfólio e tarefas. Os caminhos ficam em portfolio_app/urls.py. |
+| [Portfólio com cadastro](portfolio-modelo-django/) | Aplicação separada que lê os registros do modelo Projeto e os apresenta na página inicial. |
 
-[Flask](FlaskProject/) e [Django](portfoliodjango/) são aplicações separadas, cada uma com seu próprio arquivo de dependências.
+## Executar um exemplo Django
 
-Para iniciar a versão Django em um ambiente virtual, entre em `portfoliodjango/`, execute `python -m pip install -r requirements.txt`, `python manage.py migrate` e `python manage.py runserver`. As migrações criam o banco local.
+Em um ambiente virtual, instale as dependências com python -m pip install -r portfoliodjango/requirements.txt a partir da raiz. Depois entre na pasta do exemplo escolhido, execute python manage.py migrate e python manage.py runserver. Cada exemplo mantém suas configurações e seu banco de desenvolvimento. No exemplo com cadastro, use python manage.py createsuperuser para acessar a administração local.
